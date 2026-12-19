@@ -1,0 +1,11 @@
+nohup: 忽略输入
+P1_DRIVER_START 2026-12-09T01:19:58Z spacing=0s R=5
+s0 SKIP (already complete, 36 results)
+s1 SKIP (already complete, 36 results)
+s2 SKIP (already complete, 36 results)
+s3 SKIP (already complete, 36 results)
+s4 START attempt=1 2026-12-09T01:19:58Z
+s4 END rc=0 attempt=1 2026-12-09T01:21:10Z
+AGGREGATE_START 2026-12-09T01:21:10Z raws: results/hw_rep/raw_s0.json results/hw_rep/raw_s1.json results/hw_rep/raw_s2.json results/hw_rep/raw_s3.json results/hw_rep/raw_s4.json
+AGGREGATE_END rc=0 2026-12-09T01:21:13Z
+P1_DRIVER_DONE 2026-12-09T01:21:13Z

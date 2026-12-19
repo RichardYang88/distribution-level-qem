@@ -1,0 +1,22 @@
+[09:18:25] circuit set: 36 circuits (4 keymap, 16 calib, 16 science), built 2026-10-15T16:29:18Z
+[09:18:25] token: 102 chars from /home/yqc/github/QEC/.originq_token
+[09:18:26] pinned qubit block [57, 67, 76, 85, 86]
+[09:18:26] keymap batch 1: 4 circuits x 200 shots
+[cloud]   job JobStatus.WAITING after 0 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.COMPUTING after 5 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.FINISHED after 11 s (poll 5 s, timeout 7200 s)
+[09:18:37] keymap batch 1: received 4 results
+[09:18:37] keymap: 4 circuits (800 shots)
+[09:18:37] pinned qubit block [57, 67, 76, 85, 86]
+[09:18:37] science+calib batch 1: 16 circuits x 1024 shots
+[cloud]   job JobStatus.WAITING after 0 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.COMPUTING after 6 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.FINISHED after 16 s (poll 5 s, timeout 7200 s)
+[09:18:54] science+calib batch 1: received 16 results
+[09:18:54] science+calib batch 2: 16 circuits x 1024 shots
+[cloud]   job JobStatus.WAITING after 0 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.COMPUTING after 5 s (poll 5 s, timeout 7200 s)
+[cloud]   job JobStatus.FINISHED after 16 s (poll 5 s, timeout 7200 s)
+[09:19:10] science+calib batch 2: received 16 results
+[09:19:10] science+calib: 32 circuits (32768 shots)
+[09:19:10] wrote results/hw_rep/raw_s3.json (36 circuit results)

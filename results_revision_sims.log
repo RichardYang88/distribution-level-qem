@@ -1,0 +1,10 @@
+nohup: 忽略输入
+=== seed 0 ===
+=== seed 1 ===
+=== seed 2 ===
+=== seed 3 ===
+=== map-iters 200 ===
+=== map-iters 800 ===
+=== n-calib 9 ===
+=== n-calib 25 ===
+ALL_DONE

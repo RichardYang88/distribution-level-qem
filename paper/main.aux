@@ -1,0 +1,181 @@
+\relax 
+\citation{cai2023quantum,endo2021hybrid}
+\citation{temme2017error,li2017efficient,endo2018practical,giurgica2020digital}
+\citation{bravyi2021mitigating,maciejewski2020mitigation}
+\citation{vandenberg2023probabilistic}
+\citation{kandala2019error,arute2019quantum,zhong2020quantum,kim2023evidence}
+\citation{preskill2018quantum,cerezo2021variational,bharti2022noisy,mcardle2020quantum}
+\citation{peruzzo2014variational,mcclean2016theory}
+\citation{caves1981quantum,giovannetti2004quantum,giovannetti2011advances,pezze2018quantum,degen2017quantum}
+\citation{biamonte2017quantum}
+\citation{yang2026dvaqem}
+\citation{yang2026aeqip}
+\citation{yang2026qrann}
+\citation{yang2026global}
+\citation{yang2026dvaqem}
+\newlabel{FirstPage}{{}{1}{}{}{}}
+\@writefile{toc}{\contentsline {title}{Distribution-level quantum error mitigation across variational model families}{1}{}}
+\@writefile{toc}{\contentsline {abstract}{Abstract}{1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}}
+\newlabel{sec:intro}{{I}{1}{}{}{}}
+\citation{maciejewski2020mitigation,huang2020predicting,chen2021robust}
+\citation{endo2018practical,giurgica2020digital}
+\citation{richardson1911}
+\citation{yang2026dvaqem}
+\citation{huggins2021virtual}
+\citation{czarnik2021error}
+\citation{mcclean2018barren}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Framework: mitigation at the observable, distribution, and model levels}{2}{}}
+\newlabel{sec:framework}{{II}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}Measurement distributions as the data of a hybrid estimator}{2}{}}
+\newlabel{sec:readout}{{II\,A}{2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}The mitigation stack}{2}{}}
+\newlabel{sec:stack}{{II\,B}{2}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {a}Observable level.}{2}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {b}Distribution level.}{2}{}}
+\newlabel{eq:dvaqem}{{1}{2}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {c}Model level.}{2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}Protocol, metrics, and noise models}{2}{}}
+\newlabel{sec:protocol}{{II\,C}{2}{}{}{}}
+\citation{yang2026aeqip}
+\citation{nielsen2010quantum}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026qrann}
+\citation{yang2026global}
+\citation{yang2026dvaqem}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Models, readouts, and verification}{3}{}}
+\newlabel{sec:models}{{III}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}AE-QIP: amplitude-estimation inner product ($K{=}8$)}{3}{}}
+\newlabel{sec:aeqip}{{III\,A}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}QRANN: verified re-implementation of the original model ($K{=}4$)}{3}{}}
+\newlabel{sec:qrann}{{III\,B}{3}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}VQ-CNNI: learned global phase estimation ($K{=}5$)}{3}{}}
+\newlabel{sec:vqcnni}{{III\,C}{3}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Equivalence of the re-implementation with the original QRANN stack~\cite  {yang2026qrann}. ``Gate slots'' compares the decomposed gate list against the qiskit-1.0.2 build: no qubit-map mismatch in 78 slots; 38 slots differ only in gate representation (e.g.\ $u2(0,\pi )$ vs $u(\pi /2,0,\pi )$), which the unitary check confirms to be exact. The cross-training row re-runs three few-shot subsets in the original environment with identical circuit, data, initialization and optimizer settings.}}{4}{}}
+\newlabel{tab:equiv}{{I}{4}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Few-shot reproduction of the original QRANN results~\cite  {yang2026qrann} (26 subsets of 20 rows, 20 trainable parameters): reported Table~4 versus our re-execution (mean $\pm $ std over subsets). The circuit-depth row records a convention difference: the original depth 14 is not reproducible from the released code path; our decomposed circuit has depth 39 (ansatz 30, size 66), and the unitary equivalence of Table~\ref {tab:equiv} shows the two represent the same unitary.}}{4}{}}
+\newlabel{tab:repro}{{II}{4}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Results: simulated noise benchmarks}{4}{}}
+\newlabel{sec:results}{{IV}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A}Headline: unmitigated versus best method}{4}{}}
+\newlabel{sec:headline}{{IV\,A}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {B}QRANN arm: why zero-noise extrapolation fails on a distribution-valued readout}{4}{}}
+\newlabel{sec:res_qrann}{{IV\,B}{4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {C}AE-QIP arm: model-based mitigation is sharp but brittle}{4}{}}
+\newlabel{sec:res_aeqip}{{IV\,C}{4}{}{}{}}
+\citation{yang2026dvaqem}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Headline results: unmitigated RMSE versus the best method per configuration (reference run, mean over 8 trials; std in Appendix~\ref {app:matrix}, seed spread in Appendix~\ref {app:stats}). Noise: analytic kernels (aeqip rows 1--2) or exact density-matrix per-gate depolarizing $p$ plus readout flip $q$. Shots $S$ per trial per fold. Gain is a dimensionless factor (unmitigated RMSE / mitigated RMSE).}}{5}{}}
+\newlabel{tab:summary}{{III}{5}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Finite-shot RMSE by method for all six configurations (log scale, reference run); each bar is labelled at its right end with the gain (factor) versus unmitigated. Grey bars mark the unmitigated baseline. The ordering of method classes---model-based MLE, observable-level, distribution-level---rearranges itself configuration by configuration, as quantified in Table~\ref {tab:summary}.}}{5}{}}
+\newlabel{fig:rmse_panels}{{1}{5}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {D}VQ-CNNI arm: reproduction of D-VAQEM with controls}{5}{}}
+\newlabel{sec:res_vqcnni}{{IV\,D}{5}{}{}{}}
+\citation{kjaergaard2020superconducting}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Mitigation gain (factor) by method (rows) and configuration (columns), reference run; grey cells with an em dash mark methods not applicable to that arm (N/A, not zero gain). Readout inversion and MLE change sign of usefulness across columns; the best D-VAQEM map is positive in every configuration, while the shot-aware linear-mse variant dips below unity in the weakest-noise AE-QIP configuration.}}{6}{}}
+\newlabel{fig:heat}{{2}{6}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {E}Cross-arm synthesis}{6}{}}
+\newlabel{sec:synthesis}{{IV\,E}{6}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Threats to validity}{6}{}}
+\newlabel{sec:caveats}{{V}{6}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {a}Surrogate kernel (AE-QIP).}{6}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {b}Sampling and seeds.}{6}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {c}Hardware run (E8).}{6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Real-hardware execution (E8): negative result and noise-regime diagnosis}{6}{}}
+\newlabel{sec:hardware}{{VI}{6}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces QRANN arm case study (frozen original model, subset 1). (a) Noiseless error floor on the 13 protocol rows: RMSE $0.1385$. (b) Clean four-bin distribution of the measured pair across probes. (c) The same probes under $p{=}0.03$, $q{=}0.05$: the histogram is displaced by up to $\mathrm  {TV}=0.308$. (d) Observable $2Z_2Z_3$ versus folding factor $\lambda \in \{1,3,5\}$: monotone contraction toward zero with a fold-invariant readout flip, so the $\lambda \to 0$ extrapolation is an intercept estimate from noisy folded circuits rather than a noise removal.}}{7}{}}
+\newlabel{fig:qrann_case}{{3}{7}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces AE-QIP arm structure. (a) UCRM loading is exact on $s\in [0.15,0.98]$. (b) Clean $K{=}8$ GQAE kernel $p(m\mid s)$. (c) The frozen noiseless decoder reproduces the identity on clean probes (train RMSE $0.015$) but is systematically biased on noisy probes ($\epsilon {=}0.25$, $q{=}0.03$): the bias that mitigation must remove.}}{7}{}}
+\newlabel{fig:aeqip_ident}{{4}{7}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Effective-$\epsilon $ surrogate for the exact-dm AE-QIP configuration. (a) Total-variation distance between the exact density-matrix kernel and the analytic surrogate as a function of $\epsilon $; the optimum $\epsilon _{\rm  fit}{=}0.241$ (dotted lines: held-out probes at $s{=}0.2,0.95$ with the same $\epsilon $). (b) Fitted $\epsilon $ versus first-principle gate-count estimates $1-(1-p)^G$ and the coherence-product bound: both overestimate, because oracle-register errors fold into the measured marginal only partially.}}{7}{}}
+\newlabel{fig:aeqip_eps}{{5}{7}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces VQ-CNNI arm. (a) Clean sector probabilities $p(m\mid \phi )$; (b) the same under $p{=}0.01$, $q{=}0.02$; (c) wrap-robust median SWPE (dB, lower is better) by method over all trials: distribution-level methods gain $15$--$17$ dB over the unmitigated baseline, ZNE about $10$ dB.}}{8}{}}
+\newlabel{fig:vqcnni_case}{{6}{8}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces E8 hardware quota budget at the current default size. Calibration rows exclude the model's own few-shot training subset; science rows are held-out.}}{8}{}}
+\newlabel{tab:hwbudget}{{IV}{8}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Real-hardware (WK\_C180\_3) QRANN results at $S{=}1024$: RMSE and MAE of the standardized alloy property over the 8 held-out science rows, scored on their fold-1 distributions (fold 3 supplies the $\lambda $ axis for ZNE); a single hardware submission. The maps are trained on the hardware's own calibration rows. The noiseless floor of the frozen model on the same rows is RMSE $0.0617$. 95\% CI: percentile interval over $B{=}2000$ multinomial count-bootstraps at the observed shot counts, with the \emph  {full mitigation stack refit} in every replicate (readout inversion, all five maps, decoder retraining, ZNE); the interval covers shot noise and calibration-fit variability, \emph  {not} device drift across submissions.}}{8}{}}
+\newlabel{tab:hw}{{V}{8}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces Simulator scan on the \emph  {identical} protocol (same 8 calibration / 8 science rows, folds $\{1,3\}$, $S{=}1024$, same analysis pipeline): exact density-matrix per-gate depolarizing $p$ plus readout flip $q$, sampled into synthetic counts (reference seed; two further seeds shift the flip bracket to $\mathrm  {TV}_1\approx 0.38$--$0.43$, see text). $\mathrm  {TV}_1$: total variation to the noiseless kernel (fold 1, max over rows). Best gain: best distribution-level map vs.\ unmitigated. The family flips (best gain $<1$) at $\mathrm  {TV}_1^\ast \approx 0.40$, none$^\ast \approx 1.01$--$1.05$; the hardware point (last row, WK\_C180\_3) lies well outside the scan range.}}{9}{}}
+\newlabel{tab:scan}{{VI}{9}{}{}{}}
+\citation{kandala2019error,vandenberg2023probabilistic}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {a}Scope, failure criterion, and fallback.}{10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Conclusion}{10}{}}
+\newlabel{sec:conclusion}{{VII}{10}{}{}{}}
+\gdef \LT@i {\LT@entry 
+    {4}{81.35452pt}\LT@entry 
+    {4}{71.79585pt}\LT@entry 
+    {4}{55.96786pt}\LT@entry 
+    {1}{18.65285pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces Multi-depth D-VAQEM scan on WK\_C180\_3, qubit block~[96,106], 200~shots per circuit, 8~calibration~$+$~8~science circuits per depth.}}{11}{}}
+\newlabel{tab:depthscan}{{VII}{11}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {}Acknowledgments}{11}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {}Data Availability}{11}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {}Competing interests.}{11}{}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {}AI-use disclosure.}{11}{}}
+\@writefile{toc}{\appendix }
+\@writefile{toc}{\contentsline {section}{\numberline {A}Full method matrix}{11}{}}
+\newlabel{app:matrix}{{A}{11}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VIII}{Full method matrix: RMSE with trial std in parentheses, and gain versus unmitigated, for all arms, configurations and methods. AE-QIP rows use $S{=}4096$, QRANN and VQ-CNNI $S{=}1024$ shots per trial; per-row MAE values are in the released JSON.}}{11}{}}
+\newlabel{tab:matrix}{{VIII}{11}{}{}{}}
+\bibdata{mainNotes,refs}
+\bibcite{cai2023quantum}{{1}{2023}{{Cai\ \emph  {et~al.}}}{{Cai, Babbush, Benjamin, Endo, Huggins, Li, McClean,\ and\ O'Brien}}}
+\bibcite{endo2021hybrid}{{2}{2021}{{Endo\ \emph  {et~al.}}}{{Endo, Cai, Benjamin,\ and\ Yuan}}}
+\bibcite{temme2017error}{{3}{2017}{{Temme\ \emph  {et~al.}}}{{Temme, Bravyi,\ and\ Gambetta}}}
+\bibcite{li2017efficient}{{4}{2017}{{Li\ and\ Benjamin}}{{}}}
+\bibcite{endo2018practical}{{5}{2018}{{Endo\ \emph  {et~al.}}}{{Endo, Benjamin,\ and\ Li}}}
+\bibcite{giurgica2020digital}{{6}{2020}{{Giurgica-Tiron\ \emph  {et~al.}}}{{Giurgica-Tiron, Hindy, LaRose, Mari,\ and\ Zeng}}}
+\bibcite{bravyi2021mitigating}{{7}{2021}{{Bravyi\ \emph  {et~al.}}}{{Bravyi, Sheldon, Kandala, Mckay,\ and\ Gambetta}}}
+\bibcite{maciejewski2020mitigation}{{8}{2020}{{Maciejewski\ \emph  {et~al.}}}{{Maciejewski, Zimbor\'as,\ and\ Oszmaniec}}}
+\@writefile{toc}{\contentsline {section}{\numberline {B}Replication statistics and protocol sensitivity}{12}{}}
+\newlabel{app:stats}{{B}{12}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1}Multi-seed replication}{12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2}Paired significance tests}{12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3}Protocol sensitivity}{12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4}Hardware bootstrap}{12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5}Numerical reproducibility}{12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {C}Reproducibility and data availability}{12}{}}
+\newlabel{app:repro}{{C}{12}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {}References}{12}{}}
+\bibcite{vandenberg2023probabilistic}{{9}{2023}{{van~den Berg\ \emph  {et~al.}}}{{van~den Berg, Minev, Kandala,\ and\ Temme}}}
+\bibcite{kandala2019error}{{10}{2019}{{Kandala\ \emph  {et~al.}}}{{Kandala, Temme, C\'orcoles, Mezzacapo, Chow,\ and\ Gambetta}}}
+\bibcite{arute2019quantum}{{11}{2019}{{Arute\ \emph  {et~al.}}}{{Arute, Arya, Babbush, Bacon, Bardin, Barends, Biswas, Boixo, Brandao, Buell \emph  {et~al.}}}}
+\bibcite{zhong2020quantum}{{12}{2020}{{Zhong\ \emph  {et~al.}}}{{Zhong, Wang, Deng, Chen, Peng, Luo, Qin, Wu, Ding, Hu, Hu, Yang, Zhang, Li, Li, Jiang, Gan, Yang, You, Wang, Li, Liu, Lu,\ and\ Pan}}}
+\bibcite{kim2023evidence}{{13}{2023}{{Kim\ \emph  {et~al.}}}{{Kim, Eddins, Anand, Wei, van~den Berg, Rosenblatt, Nayfeh, Wu, Zaletel, Temme,\ and\ Kandala}}}
+\bibcite{preskill2018quantum}{{14}{2018}{{Preskill}}{{}}}
+\bibcite{cerezo2021variational}{{15}{2021}{{Cerezo\ \emph  {et~al.}}}{{Cerezo, Arrasmith, Babbush, Benjamin, Endo, Fujii, McClean, Mitarai, Yuan, Cincio,\ and\ Coles}}}
+\bibcite{bharti2022noisy}{{16}{2022}{{Bharti\ \emph  {et~al.}}}{{Bharti, Cervera-Lierta, Kyaw, Haug, Alperin-Lea, Anand, Degroote, Lim, Kottmann \emph  {et~al.}}}}
+\bibcite{mcardle2020quantum}{{17}{2020}{{McArdle\ \emph  {et~al.}}}{{McArdle, Endo, Aspuru-Guzik, Benjamin,\ and\ Yuan}}}
+\bibcite{peruzzo2014variational}{{18}{2014}{{Peruzzo\ \emph  {et~al.}}}{{Peruzzo, McClean, Shadbolt, Yung, Zhou, Love, Aspuru-Guzik,\ and\ O'Brien}}}
+\bibcite{mcclean2016theory}{{19}{2016}{{McClean\ \emph  {et~al.}}}{{McClean, Romero, Babbush,\ and\ Aspuru-Guzik}}}
+\bibcite{caves1981quantum}{{20}{1981}{{Caves}}{{}}}
+\bibcite{giovannetti2004quantum}{{21}{2004}{{Giovannetti\ \emph  {et~al.}}}{{Giovannetti, Lloyd,\ and\ Maccone}}}
+\bibcite{giovannetti2011advances}{{22}{2011}{{Giovannetti\ \emph  {et~al.}}}{{Giovannetti, Lloyd,\ and\ Maccone}}}
+\bibcite{pezze2018quantum}{{23}{2018}{{Pezz\`e\ \emph  {et~al.}}}{{Pezz\`e, Smerzi, Oberthaler, Schmied,\ and\ Treutlein}}}
+\bibcite{degen2017quantum}{{24}{2017}{{Degen\ \emph  {et~al.}}}{{Degen, Reinhard,\ and\ Cappellaro}}}
+\bibcite{biamonte2017quantum}{{25}{2017}{{Biamonte\ \emph  {et~al.}}}{{Biamonte, Wittek, Pancotti, Rebentrost, Wiebe,\ and\ Lloyd}}}
+\bibcite{yang2026dvaqem}{{26}{2026{}}{{Yang\ and\ Wei}}{{}}}
+\bibcite{yang2026aeqip}{{27}{2026{}}{{Yang\ and\ Wei}}{{}}}
+\bibcite{yang2026qrann}{{28}{2026{}}{{Yang\ \emph  {et~al.}}}{{Yang, Zhang,\ and\ Wei}}}
+\bibcite{yang2026global}{{29}{2026{}}{{Yang\ \emph  {et~al.}}}{{Yang, Feng,\ and\ Wei}}}
+\@writefile{lot}{\contentsline {table}{\numberline {IX}{\ignorespaces Best distribution-level map gain (unmitigated/mitigated RMSE) per configuration and sampling seed; mean$\pm $sample SD over the four seeds, and decoder-retraining gain (mean$\pm $SD). Seed~0 is the reference run of Table~\ref {tab:summary}. The best map exceeds unity in every cell.}}{13}{}}
+\newlabel{tab:seedgains}{{IX}{13}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {X}{\ignorespaces Best distribution-level map gain (unmitigated/mitigated RMSE) under protocol sensitivity passes at seed~0: map-training iterations $200/400/800$ (default $400$) and calibration-set size $9/17/25$ (default $17$). The best-map gain exceeds unity in every cell; the iter-400 and calib-17 columns are the reference run of Table~\ref {tab:seedgains}.}}{13}{}}
+\newlabel{tab:sens}{{X}{13}{}{}{}}
+\bibcite{huang2020predicting}{{30}{2020}{{Huang\ \emph  {et~al.}}}{{Huang, Kueng,\ and\ Preskill}}}
+\bibcite{chen2021robust}{{31}{2021}{{Chen\ \emph  {et~al.}}}{{Chen, Yu, Zeng,\ and\ Flammia}}}
+\bibcite{richardson1911}{{32}{1911}{{Richardson}}{{}}}
+\bibcite{huggins2021virtual}{{33}{2021}{{Huggins\ \emph  {et~al.}}}{{Huggins, McArdle, O'Brien, Lee, Rubin, Boixo, Whaley, Babbush,\ and\ McClean}}}
+\bibcite{czarnik2021error}{{34}{2021}{{Czarnik\ \emph  {et~al.}}}{{Czarnik, Arrasmith, Coles,\ and\ Cincio}}}
+\bibcite{mcclean2018barren}{{35}{2018}{{McClean\ \emph  {et~al.}}}{{McClean, Boixo, Smelyanskiy, Babbush,\ and\ Neven}}}
+\bibcite{nielsen2010quantum}{{36}{2010}{{Nielsen\ and\ Chuang}}{{}}}
+\bibcite{kjaergaard2020superconducting}{{37}{2020}{{Kjaergaard\ \emph  {et~al.}}}{{Kjaergaard, Schwartz, Braumuller, Krantz, Wang, Gustavsson,\ and\ Oliver}}}
+\bibstyle{apsrev4-2}
+\citation{REVTEX42Control}
+\citation{apsrev42Control}
+\newlabel{LastBibItem}{{37}{14}{}{}{}}
+\newlabel{LastPage}{{}{14}{}{}{}}
+\gdef \@abspage@last{14}

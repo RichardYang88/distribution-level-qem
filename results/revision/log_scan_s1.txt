@@ -1,0 +1,19 @@
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.02  q=0.05  TV=0.271/0.388 none=0.6930 zne=0.5555 gain lin_ce=5.09 mlp_l2=4.09 best=5.14
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.03  q=0.05  TV=0.310/0.409 none=0.8112 zne=0.7054 gain lin_ce=3.76 mlp_l2=3.25 best=3.76
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.04  q=0.05  TV=0.372/0.444 none=0.9370 zne=0.8769 gain lin_ce=1.01 mlp_l2=1.51 best=1.78
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.05  q=0.05  TV=0.395/0.446 none=0.9928 zne=0.9565 gain lin_ce=1.00 mlp_l2=0.97 best=1.04
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.06  q=0.05  TV=0.409/0.407 none=1.0342 zne=1.0343 gain lin_ce=0.94 mlp_l2=0.83 best=1.03
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.08  q=0.05  TV=0.403/0.407 none=0.9842 zne=0.9561 gain lin_ce=0.76 mlp_l2=1.10 best=1.10
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.05  q=0.02  TV=0.389/0.446 none=0.9770 zne=0.9333 gain lin_ce=1.20 mlp_l2=1.25 best=1.58
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.08  q=0.02  TV=0.401/0.407 none=0.9793 zne=0.9489 gain lin_ce=0.72 mlp_l2=1.28 best=1.28
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+p=0.12  q=0.02  TV=0.426/0.432 none=1.0701 zne=1.0558 gain lin_ce=0.84 mlp_l2=0.69 best=0.84
+hardware: TV=0.380/0.393 none=0.8610 all gains < 1

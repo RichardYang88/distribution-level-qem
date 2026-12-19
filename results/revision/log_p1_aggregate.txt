@@ -1,0 +1,14 @@
+[09:21:11] submission 0: none=0.8289 zne=0.8738
+[09:21:11] submission 1: none=1.1501 zne=1.2123
+[09:21:12] submission 2: none=1.0064 zne=1.1611
+[09:21:12] submission 3: none=1.1484 zne=1.3022
+[09:21:13] submission 4: none=0.6794 zne=0.8069
+[09:21:13] wrote /home/yqc/github/VAQEM/fusion_experiments/results/revision/hw_replication.json (mode=real, R=5)
+
+== ZNE-vs-none gap: mean=-0.1086 between-submission SD=0.0518 ==
+== MDE(80% power, alpha=0.05): assumed-drift SD 0.052 -> 0.0861; measured SD 0.0518 -> 0.08613261358618221 ==
+none                   gain 1.000 (between-sub SD 0.000) p=nan
+linv_calib             gain 0.798 (between-sub SD 0.155) p=0.053
+zne_richardson         gain 0.898 (between-sub SD 0.049) p=0.009
+dvaqem_mlp_l2          gain 0.692 (between-sub SD 0.185) p=0.034
+retrain_decoder        gain 0.745 (between-sub SD 0.231) p=0.104

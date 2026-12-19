@@ -1,0 +1,19 @@
+% requires booktabs
+\begin{table}[t]
+\centering
+\footnotesize
+\caption{Fusion PoC headline: unmitigated vs best mitigation per configuration.}
+\label{tab:fusion-summary}
+\begin{tabular}{lllrrrlrr}
+\toprule
+arm & config & noise & shots & n\_trials & rmse\_none & best\_method & rmse\_best & gain\_best \\
+\midrule
+aeqip & readout\_only & analytic eps=0.0, q=0.03 & 4096 & 8 & 0.0309 & mle\_oracle & 0.0047 & 6.63 \\
+aeqip & depol\_plus\_readout & analytic eps=0.25, q=0.03 & 4096 & 8 & 0.0683 & mle\_oracle & 0.0237 & 2.89 \\
+aeqip & exact\_dm\_pgate & exact dm, p=1e-05/gate, q=0.02 & 4096 & 8 & 0.0381 & dvaqem\_linear\_mse & 0.0139 & 2.74 \\
+qrann & mild & exact dm, p\_gate=0.01, q\_read=0.02 & 1024 & 8 & 0.4509 & dvaqem\_mlp\_l2 & 0.1613 & 2.80 \\
+qrann & strong & exact dm, p\_gate=0.03, q\_read=0.05 & 1024 & 8 & 0.8610 & dvaqem\_mlp\_l2 & 0.2573 & 3.35 \\
+vqcnni & depol\_readout & depol p=0.01, readout q=0.02 & 1024 & 8 & 0.5133 & retrain\_decoder & 0.0608 & 8.44 \\
+\bottomrule
+\end{tabular}
+\end{table}

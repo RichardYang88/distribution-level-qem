@@ -1,0 +1,541 @@
+{
+ "meta": {
+  "mode": "sim",
+  "backend": "pyqpanda3 CPUQVM (local)",
+  "shots": 1024,
+  "keymap_shots": 200,
+  "submitted_utc": "2026-10-15T16:29:27Z",
+  "n_results": 36,
+  "model_subset": 1
+ },
+ "results": [
+  {
+   "i": 0,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "00",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "00": 200
+   }
+  },
+  {
+   "i": 1,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "01",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "01": 200
+   }
+  },
+  {
+   "i": 2,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "10",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "10": 200
+   }
+  },
+  {
+   "i": 3,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "11",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "11": 200
+   }
+  },
+  {
+   "i": 4,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 0,
+   "label": null,
+   "index": 0,
+   "shots": 1024,
+   "counts": {
+    "11": 92,
+    "10": 418,
+    "01": 443,
+    "00": 71
+   }
+  },
+  {
+   "i": 5,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 0,
+   "label": null,
+   "index": 0,
+   "shots": 1024,
+   "counts": {
+    "11": 83,
+    "10": 406,
+    "01": 460,
+    "00": 75
+   }
+  },
+  {
+   "i": 6,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 91,
+   "label": null,
+   "index": 1,
+   "shots": 1024,
+   "counts": {
+    "11": 74,
+    "10": 448,
+    "01": 430,
+    "00": 72
+   }
+  },
+  {
+   "i": 7,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 91,
+   "label": null,
+   "index": 1,
+   "shots": 1024,
+   "counts": {
+    "11": 89,
+    "10": 439,
+    "01": 425,
+    "00": 71
+   }
+  },
+  {
+   "i": 8,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 163,
+   "label": null,
+   "index": 2,
+   "shots": 1024,
+   "counts": {
+    "11": 383,
+    "10": 198,
+    "01": 144,
+    "00": 299
+   }
+  },
+  {
+   "i": 9,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 163,
+   "label": null,
+   "index": 2,
+   "shots": 1024,
+   "counts": {
+    "11": 386,
+    "10": 200,
+    "01": 134,
+    "00": 304
+   }
+  },
+  {
+   "i": 10,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 234,
+   "label": null,
+   "index": 3,
+   "shots": 1024,
+   "counts": {
+    "11": 377,
+    "10": 185,
+    "01": 159,
+    "00": 303
+   }
+  },
+  {
+   "i": 11,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 234,
+   "label": null,
+   "index": 3,
+   "shots": 1024,
+   "counts": {
+    "11": 402,
+    "10": 184,
+    "01": 127,
+    "00": 311
+   }
+  },
+  {
+   "i": 12,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 306,
+   "label": null,
+   "index": 4,
+   "shots": 1024,
+   "counts": {
+    "11": 73,
+    "10": 370,
+    "01": 448,
+    "00": 133
+   }
+  },
+  {
+   "i": 13,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 306,
+   "label": null,
+   "index": 4,
+   "shots": 1024,
+   "counts": {
+    "11": 75,
+    "10": 374,
+    "01": 411,
+    "00": 164
+   }
+  },
+  {
+   "i": 14,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 377,
+   "label": null,
+   "index": 5,
+   "shots": 1024,
+   "counts": {
+    "11": 131,
+    "10": 423,
+    "01": 419,
+    "00": 51
+   }
+  },
+  {
+   "i": 15,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 377,
+   "label": null,
+   "index": 5,
+   "shots": 1024,
+   "counts": {
+    "11": 142,
+    "10": 380,
+    "01": 440,
+    "00": 62
+   }
+  },
+  {
+   "i": 16,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 449,
+   "label": null,
+   "index": 6,
+   "shots": 1024,
+   "counts": {
+    "11": 94,
+    "10": 408,
+    "01": 448,
+    "00": 74
+   }
+  },
+  {
+   "i": 17,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 449,
+   "label": null,
+   "index": 6,
+   "shots": 1024,
+   "counts": {
+    "11": 122,
+    "10": 408,
+    "01": 419,
+    "00": 75
+   }
+  },
+  {
+   "i": 18,
+   "purpose": "calib",
+   "fold": 1,
+   "row": 520,
+   "label": null,
+   "index": 7,
+   "shots": 1024,
+   "counts": {
+    "11": 84,
+    "10": 437,
+    "01": 428,
+    "00": 75
+   }
+  },
+  {
+   "i": 19,
+   "purpose": "calib",
+   "fold": 3,
+   "row": 520,
+   "label": null,
+   "index": 7,
+   "shots": 1024,
+   "counts": {
+    "11": 104,
+    "10": 435,
+    "01": 411,
+    "00": 74
+   }
+  },
+  {
+   "i": 20,
+   "purpose": "science",
+   "fold": 1,
+   "row": 0,
+   "label": null,
+   "index": 0,
+   "shots": 1024,
+   "counts": {
+    "11": 57,
+    "10": 415,
+    "01": 463,
+    "00": 89
+   }
+  },
+  {
+   "i": 21,
+   "purpose": "science",
+   "fold": 3,
+   "row": 0,
+   "label": null,
+   "index": 0,
+   "shots": 1024,
+   "counts": {
+    "11": 68,
+    "10": 425,
+    "01": 448,
+    "00": 83
+   }
+  },
+  {
+   "i": 22,
+   "purpose": "science",
+   "fold": 1,
+   "row": 32,
+   "label": null,
+   "index": 1,
+   "shots": 1024,
+   "counts": {
+    "11": 388,
+    "10": 193,
+    "01": 136,
+    "00": 307
+   }
+  },
+  {
+   "i": 23,
+   "purpose": "science",
+   "fold": 3,
+   "row": 32,
+   "label": null,
+   "index": 1,
+   "shots": 1024,
+   "counts": {
+    "11": 359,
+    "10": 193,
+    "01": 143,
+    "00": 329
+   }
+  },
+  {
+   "i": 24,
+   "purpose": "science",
+   "fold": 1,
+   "row": 64,
+   "label": null,
+   "index": 2,
+   "shots": 1024,
+   "counts": {
+    "11": 397,
+    "10": 177,
+    "01": 150,
+    "00": 300
+   }
+  },
+  {
+   "i": 25,
+   "purpose": "science",
+   "fold": 3,
+   "row": 64,
+   "label": null,
+   "index": 2,
+   "shots": 1024,
+   "counts": {
+    "11": 384,
+    "10": 174,
+    "01": 160,
+    "00": 306
+   }
+  },
+  {
+   "i": 26,
+   "purpose": "science",
+   "fold": 1,
+   "row": 96,
+   "label": null,
+   "index": 3,
+   "shots": 1024,
+   "counts": {
+    "11": 90,
+    "10": 430,
+    "01": 421,
+    "00": 83
+   }
+  },
+  {
+   "i": 27,
+   "purpose": "science",
+   "fold": 3,
+   "row": 96,
+   "label": null,
+   "index": 3,
+   "shots": 1024,
+   "counts": {
+    "11": 108,
+    "10": 429,
+    "01": 400,
+    "00": 87
+   }
+  },
+  {
+   "i": 28,
+   "purpose": "science",
+   "fold": 1,
+   "row": 127,
+   "label": null,
+   "index": 4,
+   "shots": 1024,
+   "counts": {
+    "11": 424,
+    "10": 185,
+    "01": 140,
+    "00": 275
+   }
+  },
+  {
+   "i": 29,
+   "purpose": "science",
+   "fold": 3,
+   "row": 127,
+   "label": null,
+   "index": 4,
+   "shots": 1024,
+   "counts": {
+    "11": 412,
+    "10": 196,
+    "01": 137,
+    "00": 279
+   }
+  },
+  {
+   "i": 30,
+   "purpose": "science",
+   "fold": 1,
+   "row": 159,
+   "label": null,
+   "index": 5,
+   "shots": 1024,
+   "counts": {
+    "11": 391,
+    "10": 188,
+    "01": 140,
+    "00": 305
+   }
+  },
+  {
+   "i": 31,
+   "purpose": "science",
+   "fold": 3,
+   "row": 159,
+   "label": null,
+   "index": 5,
+   "shots": 1024,
+   "counts": {
+    "11": 379,
+    "10": 191,
+    "01": 152,
+    "00": 302
+   }
+  },
+  {
+   "i": 32,
+   "purpose": "science",
+   "fold": 1,
+   "row": 191,
+   "label": null,
+   "index": 6,
+   "shots": 1024,
+   "counts": {
+    "11": 39,
+    "10": 509,
+    "01": 429,
+    "00": 47
+   }
+  },
+  {
+   "i": 33,
+   "purpose": "science",
+   "fold": 3,
+   "row": 191,
+   "label": null,
+   "index": 6,
+   "shots": 1024,
+   "counts": {
+    "11": 52,
+    "10": 520,
+    "01": 425,
+    "00": 27
+   }
+  },
+  {
+   "i": 34,
+   "purpose": "science",
+   "fold": 1,
+   "row": 223,
+   "label": null,
+   "index": 7,
+   "shots": 1024,
+   "counts": {
+    "11": 363,
+    "10": 202,
+    "01": 161,
+    "00": 298
+   }
+  },
+  {
+   "i": 35,
+   "purpose": "science",
+   "fold": 3,
+   "row": 223,
+   "label": null,
+   "index": 7,
+   "shots": 1024,
+   "counts": {
+    "11": 387,
+    "10": 192,
+    "01": 139,
+    "00": 306
+   }
+  }
+ ]
+}

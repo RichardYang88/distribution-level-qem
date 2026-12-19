@@ -1,0 +1,103 @@
+[23:13:33] AE-QIP arm: h=3 (K=8), shots=4096, trials=8
+[23:13:53] frozen decoder trained (noiseless train RMSE 0.0146)
+[23:13:54] validating eps surrogate: fit eps at s=0.5 from exact dm (p_gate=1.0e-05), check at s=0.2, 0.95
+  s=+0.50 [fit]   eps_fit=0.2410  TV=4.74e-02   (first-principle eps: bernoulli=0.2961 coherence=0.3217, G=35111 noisy gates)
+  s=+0.20 [check] eps_fit=0.2410  TV=3.71e-02
+  s=+0.95 [check] eps_fit=0.2410  TV=7.48e-02
+[23:14:33] AE-QIP [readout_only] eps=0.0 q=0.03 -- RMSE(s), S=4096
+  method                        RMSE    +-std       MAE
+  none                        0.0304   0.0044    0.0204
+  linv_known                  0.0176   0.0060    0.0110
+  linv_calib                  0.0174   0.0061    0.0109
+  mle_ideal                   0.0549   0.0008    0.0330
+  mle_oracle                  0.0140   0.0157    0.0069
+  dvaqem_linear_ce            0.0238   0.0040    0.0188
+  dvaqem_linear_l2            0.0173   0.0059    0.0110
+  dvaqem_mlp_ce               0.0206   0.0038    0.0125
+  dvaqem_mlp_l2               0.0214   0.0029    0.0147
+  dvaqem_linear_mse           0.0384   0.0011    0.0255
+  retrain_decoder             0.0217   0.0049    0.0160
+[23:14:34] AE-QIP [depol_plus_readout] eps=0.25 q=0.03 -- RMSE(s), S=4096
+  method                        RMSE    +-std       MAE
+  none                        0.0683   0.0020    0.0522
+  linv_calib                  0.0265   0.0074    0.0159
+  mle_ideal                   0.1301   0.0006    0.0903
+  mle_oracle                  0.0243   0.0140    0.0112
+  dvaqem_linear_ce            0.0513   0.0035    0.0367
+  dvaqem_linear_l2            0.0265   0.0073    0.0159
+  dvaqem_mlp_ce               0.0238   0.0039    0.0157
+  dvaqem_mlp_l2               0.0235   0.0029    0.0153
+  dvaqem_linear_mse           0.0378   0.0051    0.0289
+  retrain_decoder             0.0329   0.0040    0.0258
+[23:14:34] building exact-dm data (p_gate=1.0e-05 q=0.02) -- ~4 s/probe x 30 probes
+[23:20:35] exact-dm data built
+[23:20:48] AE-QIP [exact_dm_pgate] p_gate=1.0e-05 q=0.02 -- RMSE(s), S=4096
+  method                        RMSE    +-std       MAE
+  none                        0.0346   0.0030    0.0291
+  linv_calib                  0.1081   0.0263    0.0719
+  mle_ideal                   0.0679   0.0005    0.0532
+  mle_oracle                  0.0579   0.0015    0.0339
+  dvaqem_linear_ce            0.0300   0.0048    0.0228
+  dvaqem_linear_l2            0.0313   0.0041    0.0224
+  dvaqem_mlp_ce               0.0195   0.0023    0.0136
+  dvaqem_mlp_l2               0.0174   0.0026    0.0125
+  dvaqem_linear_mse           0.0134   0.0032    0.0097
+  retrain_decoder             0.0197   0.0041    0.0152
+[23:20:48] QRANN arm (authors' model: 5 qubits, K=4 on the pooled pair (q2,q3)): shots=1024, trials=8
+  loaded cached few-shot weights from /home/yqc/github/VAQEM/fusion_experiments/results/qrann_ref_fewshot.npz
+[23:20:48] frozen model = few-shot subset 2/26 (median_r2); noiseless test R^2=0.9873 RMSE=0.1172 MAE=0.0726
+[23:20:48] few-shot reproduction over 26 subsets: R^2=0.9801+-0.0158 RMSE=0.1388+-0.0474 MAE=0.0904+-0.0184 (paper Table 4: R^2=0.984+-0.010 RMSE=0.127+-0.036 MAE=0.086+-0.017)
+[23:20:48] verifying the re-execution against the authors' environment
+[23:20:48]   dist-vs-observable 2.2e-16 | unitary-vs-qiskit1.0.2 0.0e+00 | forward-vs-authors-EstimatorQNN 9.4e-16
+[23:20:48]   authors'-stack training cross-check (3 subsets): max abs diff R^2=2.2e-04 RMSE=6.5e-04
+[23:20:48] noiseless QRANN on the 13 held-out test rows: RMSE=0.1385 MAE=0.0985 (this is the accuracy floor mitigation is trying to recover)
+[23:20:49] exact dm data built in 0.5s (p_gate=0.01, q_read=0.02, folds=(1, 3, 5))
+[23:20:49] QRANN [mild] p_gate=0.01 q_read=0.02 -- RMSE(y), S=1024
+  method                        RMSE    +-std       MAE
+  none                        0.4366   0.0146    0.3961
+  linv_known_readout          0.3849   0.0155    0.3513
+  linv_calib                  0.2240   0.0340    0.1779
+  zne_richardson              0.2506   0.0400    0.2040
+  zne_poly1                   0.3141   0.0237    0.2909
+  dvaqem_linear_ce            0.2078   0.0298    0.1568
+  dvaqem_linear_l2            0.2042   0.0313    0.1522
+  dvaqem_mlp_ce               0.1783   0.0197    0.1274
+  dvaqem_mlp_l2               0.1738   0.0193    0.1246
+  dvaqem_linear_mse           0.2079   0.0301    0.1531
+  retrain_decoder             0.2149   0.0280    0.1570
+[23:20:50] exact dm data built in 0.5s (p_gate=0.03, q_read=0.05, folds=(1, 3, 5))
+[23:20:50] QRANN [strong] p_gate=0.03 q_read=0.05 -- RMSE(y), S=1024
+  method                        RMSE    +-std       MAE
+  none                        0.8627   0.0087    0.7784
+  linv_known_readout          0.8102   0.0105    0.7286
+  linv_calib                  0.4788   0.0549    0.3978
+  zne_richardson              0.6995   0.0385    0.6140
+  zne_poly1                   0.8304   0.0218    0.7390
+  dvaqem_linear_ce            0.3494   0.0430    0.2739
+  dvaqem_linear_l2            0.3329   0.0451    0.2631
+  dvaqem_mlp_ce               0.2503   0.0491    0.1818
+  dvaqem_mlp_l2               0.2466   0.0407    0.1837
+  dvaqem_linear_mse           0.3163   0.0395    0.2503
+  retrain_decoder             0.3730   0.0478    0.3029
+[23:20:50] VQ-CNNI arm: N=4, depol p=0.01 readout q=0.02, shots=1024, trials=8
+[23:20:50] exact dm data built (0.0s + 0.0s)
+[23:20:52] VQ-CNNI N=4 depol p=0.01 q=0.02 -- RMSE(phi), S=1024
+  method                        RMSE    +-std       MAE
+  none                        0.5215   0.0271    0.3974
+  linv_known_fit              0.0649   0.0110    0.0530
+  linv_calib                  0.0599   0.0054    0.0474
+  zne_richardson              0.1557   0.0175    0.1170
+  dvaqem_linear_ce            0.0641   0.0108    0.0519
+  dvaqem_mlp_ce               0.0700   0.0093    0.0543
+  dvaqem_linear_mse           0.0599   0.0051    0.0477
+  retrain_decoder             0.0655   0.0106    0.0522
+  method                    swpe_db(med)
+  none                           -9.7523
+  linv_known_fit                -26.4547
+  linv_calib                    -29.4424
+  zne_richardson                -22.1617
+  dvaqem_linear_ce              -26.7158
+  dvaqem_mlp_ce                 -26.6336
+  dvaqem_linear_mse             -29.3702
+  retrain_decoder               -27.9738
+[23:20:52] done in 438.8s -> /home/yqc/github/VAQEM/fusion_experiments/results/fusion_poc.json

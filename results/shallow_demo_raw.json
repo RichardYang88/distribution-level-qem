@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "mode": "keymap",
+  "backend": "WK_C180_3",
+  "shots": 200,
+  "keymap_shots": 200,
+  "mapping": true
+ },
+ "results": [
+  {
+   "i": 0,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "00",
+   "shots": 200,
+   "counts": {
+    "00": 163,
+    "10": 37
+   }
+  },
+  {
+   "i": 1,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "01",
+   "shots": 200,
+   "counts": {
+    "00": 163,
+    "01": 0,
+    "10": 37,
+    "11": 1
+   }
+  },
+  {
+   "i": 2,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "10",
+   "shots": 200,
+   "counts": {
+    "00": 0,
+    "10": 200
+   }
+  },
+  {
+   "i": 3,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "11",
+   "shots": 200,
+   "counts": {
+    "00": 0,
+    "10": 200
+   }
+  }
+ ]
+}
