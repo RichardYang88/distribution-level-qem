@@ -1,0 +1,265 @@
+{
+ "meta": {
+  "mode": "real",
+  "R": 5,
+  "seed": 20000,
+  "circuits": "hw_qrann_circuits.json",
+  "submission_timestamps_utc": [
+   "2026-12-09T01:03:10Z",
+   "2026-12-09T01:13:28Z",
+   "2026-12-09T01:16:25Z",
+   "2026-12-09T01:19:10Z",
+   "2026-12-09T01:21:10Z"
+  ],
+  "span_minutes": 18.0,
+  "note": "real repeated-submission replication",
+  "window_note": "5 independent submissions spanning 18.0 min (2026-12-09T01:03:10Z .. 2026-12-09T01:21:10Z); likely within one device calibration window, so the measured between-submission SD captures run-to-run variability and is a LOWER BOUND on full calibration drift.",
+  "protocol": "identical 36-circuit package resubmitted R>=5 times as independent queue jobs; full stack refit per submission; paired one-sample t-test across submissions on per-method RMSE vs none"
+ },
+ "per_submission": [
+  {
+   "raw": "raw_s0.json",
+   "submitted_utc": "2026-12-09T01:03:10Z",
+   "rmse": {
+    "none": 0.828913456270138,
+    "linv_calib": 1.3527812437052527,
+    "zne_richardson": 0.8738199073090488,
+    "zne_poly1": 0.8738199073090488,
+    "dvaqem_linear_ce": 1.1690963995074253,
+    "dvaqem_linear_l2": 1.089740976056554,
+    "dvaqem_mlp_ce": 1.6299859510768355,
+    "dvaqem_mlp_l2": 1.5489117218667199,
+    "dvaqem_linear_mse": 1.2661182766597174,
+    "retrain_decoder": 2.0213607588932163
+   },
+   "floor": 0.061727947615532526
+  },
+  {
+   "raw": "raw_s1.json",
+   "submitted_utc": "2026-12-09T01:13:28Z",
+   "rmse": {
+    "none": 1.1500644518940426,
+    "linv_calib": 1.2212646046522406,
+    "zne_richardson": 1.212302457475745,
+    "zne_poly1": 1.212302457475745,
+    "dvaqem_linear_ce": 1.0674516404710817,
+    "dvaqem_linear_l2": 1.0812753312816876,
+    "dvaqem_mlp_ce": 1.4148687151972614,
+    "dvaqem_mlp_l2": 1.3420807866025408,
+    "dvaqem_linear_mse": 1.1035008283681857,
+    "retrain_decoder": 1.2050946726123362
+   },
+   "floor": 0.061727947615532526
+  },
+  {
+   "raw": "raw_s2.json",
+   "submitted_utc": "2026-12-09T01:16:25Z",
+   "rmse": {
+    "none": 1.0063538980437872,
+    "linv_calib": 1.4917516616726916,
+    "zne_richardson": 1.161110620745722,
+    "zne_poly1": 1.161110620745722,
+    "dvaqem_linear_ce": 1.2403191448428696,
+    "dvaqem_linear_l2": 1.2647202926125458,
+    "dvaqem_mlp_ce": 1.8433095986538333,
+    "dvaqem_mlp_l2": 1.7936520971556151,
+    "dvaqem_linear_mse": 1.236272229317341,
+    "retrain_decoder": 1.4693712919029471
+   },
+   "floor": 0.061727947615532526
+  },
+  {
+   "raw": "raw_s3.json",
+   "submitted_utc": "2026-12-09T01:19:10Z",
+   "rmse": {
+    "none": 1.1483905492745907,
+    "linv_calib": 1.4303080430283022,
+    "zne_richardson": 1.3021907685014138,
+    "zne_poly1": 1.3021907685014136,
+    "dvaqem_linear_ce": 1.4033242846983718,
+    "dvaqem_linear_l2": 1.4626270677264694,
+    "dvaqem_mlp_ce": 1.3713917172282957,
+    "dvaqem_mlp_l2": 1.9810492228141485,
+    "dvaqem_linear_mse": 1.4179709049402718,
+    "retrain_decoder": 1.6315999184310979
+   },
+   "floor": 0.061727947615532526
+  },
+  {
+   "raw": "raw_s4.json",
+   "submitted_utc": "2026-12-09T01:21:10Z",
+   "rmse": {
+    "none": 0.6794196543618436,
+    "linv_calib": 0.707498597861819,
+    "zne_richardson": 0.8069204017136388,
+    "zne_poly1": 0.8069204017136388,
+    "dvaqem_linear_ce": 0.6950139583261943,
+    "dvaqem_linear_l2": 0.734302496556708,
+    "dvaqem_mlp_ce": 0.7352841028860909,
+    "dvaqem_mlp_l2": 0.7337700426310927,
+    "dvaqem_linear_mse": 0.7094723019855742,
+    "retrain_decoder": 0.6991006023983242
+   },
+   "floor": 0.061727947615532526
+  }
+ ],
+ "methods": {
+  "dvaqem_linear_ce": {
+   "rmse_per_submission": [
+    1.1690963995074253,
+    1.0674516404710817,
+    1.2403191448428696,
+    1.4033242846983718,
+    0.6950139583261943
+   ],
+   "rmse_mean": 1.1150410855691884,
+   "rmse_sd_between": 0.2647693878194975,
+   "gain_mean": 0.8787357029401275,
+   "gain_sd_between": 0.14681724211107708,
+   "paired_t_p": 0.12765810018388185,
+   "mean_rmse_reduction": -0.1524126836003081
+  },
+  "dvaqem_linear_l2": {
+   "rmse_per_submission": [
+    1.089740976056554,
+    1.0812753312816876,
+    1.2647202926125458,
+    1.4626270677264694,
+    0.734302496556708
+   ],
+   "rmse_mean": 1.1265332328467932,
+   "rmse_sd_between": 0.2689338337004517,
+   "gain_mean": 0.8660795146173113,
+   "gain_sd_between": 0.1276116267308462,
+   "paired_t_p": 0.08848483588158972,
+   "mean_rmse_reduction": -0.16390483087791255
+  },
+  "dvaqem_linear_mse": {
+   "rmse_per_submission": [
+    1.2661182766597174,
+    1.1035008283681857,
+    1.236272229317341,
+    1.4179709049402718,
+    0.7094723019855742
+   ],
+   "rmse_mean": 1.1466669082542178,
+   "rmse_sd_between": 0.268749900371014,
+   "gain_mean": 0.8556863653774887,
+   "gain_sd_between": 0.1495112660707969,
+   "paired_t_p": 0.10108748825036941,
+   "mean_rmse_reduction": -0.1840385062853376
+  },
+  "dvaqem_mlp_ce": {
+   "rmse_per_submission": [
+    1.6299859510768355,
+    1.4148687151972614,
+    1.8433095986538333,
+    1.3713917172282957,
+    0.7352841028860909
+   ],
+   "rmse_mean": 1.3989680170084633,
+   "rmse_sd_between": 0.41602233997033655,
+   "gain_mean": 0.7257490911884387,
+   "gain_sd_between": 0.1863258071493923,
+   "paired_t_p": 0.052775440953004855,
+   "mean_rmse_reduction": -0.43633961503958296
+  },
+  "dvaqem_mlp_l2": {
+   "rmse_per_submission": [
+    1.5489117218667199,
+    1.3420807866025408,
+    1.7936520971556151,
+    1.9810492228141485,
+    0.7337700426310927
+   ],
+   "rmse_mean": 1.4798927742140235,
+   "rmse_sd_between": 0.4821974669042609,
+   "gain_mean": 0.6917534313835974,
+   "gain_sd_between": 0.18458129708337223,
+   "paired_t_p": 0.03395899343672239,
+   "mean_rmse_reduction": -0.517264372245143
+  },
+  "linv_calib": {
+   "rmse_per_submission": [
+    1.3527812437052527,
+    1.2212646046522406,
+    1.4917516616726916,
+    1.4303080430283022,
+    0.707498597861819
+   ],
+   "rmse_mean": 1.240720830184061,
+   "rmse_sd_between": 0.3147307657606424,
+   "gain_mean": 0.7984538386848732,
+   "gain_sd_between": 0.1553712058449281,
+   "paired_t_p": 0.05286124075545094,
+   "mean_rmse_reduction": -0.2780924282151808
+  },
+  "none": {
+   "rmse_per_submission": [
+    0.828913456270138,
+    1.1500644518940426,
+    1.0063538980437872,
+    1.1483905492745907,
+    0.6794196543618436
+   ],
+   "rmse_mean": 0.9626284019688803,
+   "rmse_sd_between": 0.20593606326633088,
+   "gain_mean": 1.0,
+   "gain_sd_between": 0.0
+  },
+  "retrain_decoder": {
+   "rmse_per_submission": [
+    2.0213607588932163,
+    1.2050946726123362,
+    1.4693712919029471,
+    1.6315999184310979,
+    0.6991006023983242
+   ],
+   "rmse_mean": 1.4053054488475845,
+   "rmse_sd_between": 0.49336786587571796,
+   "gain_mean": 0.7449982259287652,
+   "gain_sd_between": 0.23063078942915383,
+   "paired_t_p": 0.10430088986506568,
+   "mean_rmse_reduction": -0.4426770468787039
+  },
+  "zne_poly1": {
+   "rmse_per_submission": [
+    0.8738199073090488,
+    1.212302457475745,
+    1.161110620745722,
+    1.3021907685014136,
+    0.8069204017136388
+   ],
+   "rmse_mean": 1.0712688311491136,
+   "rmse_sd_between": 0.21803276229382515,
+   "gain_mean": 0.8975738192226483,
+   "gain_sd_between": 0.04873934449161859,
+   "paired_t_p": 0.009385914887017524,
+   "mean_rmse_reduction": -0.10864042918023323
+  },
+  "zne_richardson": {
+   "rmse_per_submission": [
+    0.8738199073090488,
+    1.212302457475745,
+    1.161110620745722,
+    1.3021907685014138,
+    0.8069204017136388
+   ],
+   "rmse_mean": 1.0712688311491139,
+   "rmse_sd_between": 0.2180327622938252,
+   "gain_mean": 0.8975738192226483,
+   "gain_sd_between": 0.04873934449161861,
+   "paired_t_p": 0.009385914887017538,
+   "mean_rmse_reduction": -0.10864042918023327
+  }
+ },
+ "zne_gap_power": {
+  "R": 5,
+  "gap_mean": -0.10864042918023327,
+  "gap_sd_between_measured": 0.051809834134796305,
+  "drift_sd_assumed": 0.03,
+  "sd_used_for_power": 0.051809834134796305,
+  "mde_80pct_alpha005": 0.08613261358618221,
+  "mde_at_measured_sd": 0.08613261358618221
+ }
+}

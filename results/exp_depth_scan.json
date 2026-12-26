@@ -1,0 +1,490 @@
+{
+ "meta": {
+  "experiment": "QRANN 5-qubit single-factor depth scan",
+  "hypothesis": "If mitigation gain improves at shallower depths on the identical 5-qubit QRANN circuit family with identical noise model, then depth/error accumulation is a binding constraint independent of qubit count",
+  "control": "TABLE V -- 5-qubit QRANN RMSE gain, S=1024, folds {1,3}, device-matched noise",
+  "variable": "circuit depth only (architectural simplification)",
+  "caveat": "Shallower variants retrained on same 8 calib rows; noiseless floor shifts; recovery ratio reported alongside gain",
+  "noise_model": "per-gate depolarizing p=0.002 + readout flip q=0.02 (device-matched)",
+  "run_utc": "2026-12-20T09:07:12Z"
+ },
+ "results": {
+  "QRANN-shallow": {
+   "arch": "QRANN-shallow",
+   "depth": 10,
+   "size": 12,
+   "n_params": 9,
+   "train_rmse": 0.4132331726268771,
+   "noiseless_floor": {
+    "rmse": 0.5504611536230112,
+    "mae": 0.48670677394785256,
+    "max_ae": 1.021123878071909
+   },
+   "tv_noisy_vs_exact_fold1": 0.0344828705767999,
+   "tv_noisy_vs_exact_fold3": 0.03265208716232301,
+   "rmse_none": 0.6720674727840297,
+   "rmse_best_mitigated": 0.577259727239495,
+   "best_mit_method": "retrain_decoder",
+   "gain": 1.1642,
+   "recovery_ratio": 1.0487,
+   "mitigation": {
+    "none": {
+     "rmse": 0.6720674727840297,
+     "mae": 0.6151148064246306,
+     "max_ae": 1.2210039686539238,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.6720674727840297
+     ],
+     "method": "none",
+     "shots": null,
+     "n_trials": 1
+    },
+    "linv_calib": {
+     "rmse": 0.640658111746346,
+     "mae": 0.5781849515249875,
+     "max_ae": 1.1140336408520508,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.640658111746346
+     ],
+     "method": "linv_calib",
+     "shots": null,
+     "n_trials": 1
+    },
+    "zne_richardson": {
+     "rmse": 0.687351141561577,
+     "rmse_std": 0.0,
+     "mae": 0.6285425407996306,
+     "method": "zne_richardson",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.687351141561577
+     ]
+    },
+    "zne_poly1": {
+     "rmse": 0.6873511415615771,
+     "rmse_std": 0.0,
+     "mae": 0.6285425407996306,
+     "method": "zne_poly",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.6873511415615771
+     ]
+    },
+    "dvaqem_linear_ce": {
+     "rmse": 0.6320666661015247,
+     "mae": 0.5660845886094487,
+     "max_ae": 1.1675593851060113,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.6320666661015247
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_linear_l2": {
+     "rmse": 0.6372627451988696,
+     "mae": 0.5737385669453634,
+     "max_ae": 1.0983272718435706,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.6372627451988696
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_mlp_ce": {
+     "rmse": 0.5984994370606511,
+     "mae": 0.530617592148684,
+     "max_ae": 1.1242278352714208,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.5984994370606511
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_mlp_l2": {
+     "rmse": 0.5967945653006599,
+     "mae": 0.5331569852146925,
+     "max_ae": 1.1015113445673448,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.5967945653006599
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_linear_mse": {
+     "rmse": 0.6267720728920204,
+     "mae": 0.5867232450523552,
+     "max_ae": 1.0005732112893244,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.6267720728920204
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "retrain_decoder": {
+     "rmse": 0.577259727239495,
+     "mae": 0.500141993606735,
+     "max_ae": 0.9727393875996961,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.577259727239495
+     ],
+     "method": "retrain_decoder",
+     "shots": null,
+     "n_trials": 1,
+     "retrain_train_rmse": 0.23682467855312822
+    }
+   },
+   "config": {
+    "n_qubits": 5,
+    "folds": [
+     1,
+     3
+    ],
+    "shots": 1024,
+    "p_gate": 0.002,
+    "q_read": 0.02,
+    "n_calib": 8,
+    "n_science": 8,
+    "task": "QRANN alloy property",
+    "observable": "2*Z_2 Z_3 (4-bin parity functional)"
+   }
+  },
+  "QRANN-medium": {
+   "arch": "QRANN-medium",
+   "depth": 16,
+   "size": 18,
+   "n_params": 15,
+   "train_rmse": 0.034302998157460955,
+   "noiseless_floor": {
+    "rmse": 0.17946894960526938,
+    "mae": 0.08310539356130645,
+    "max_ae": 0.5020694583654861
+   },
+   "tv_noisy_vs_exact_fold1": 0.05210774942701568,
+   "tv_noisy_vs_exact_fold3": 0.058707301860422445,
+   "rmse_none": 0.3282454369517816,
+   "rmse_best_mitigated": 0.1882476659037898,
+   "best_mit_method": "dvaqem_mlp_l2",
+   "gain": 1.7437,
+   "recovery_ratio": 1.0489,
+   "mitigation": {
+    "none": {
+     "rmse": 0.3282454369517816,
+     "mae": 0.2679468376746305,
+     "max_ae": 0.7522539686539238,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.3282454369517816
+     ],
+     "method": "none",
+     "shots": null,
+     "n_trials": 1
+    },
+    "linv_calib": {
+     "rmse": 0.21826140084927173,
+     "mae": 0.14982310987668296,
+     "max_ae": 0.5399751118610681,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.21826140084927173
+     ],
+     "method": "linv_calib",
+     "shots": null,
+     "n_trials": 1
+    },
+    "zne_richardson": {
+     "rmse": 0.3182095497088496,
+     "rmse_std": 0.0,
+     "mae": 0.2557398064246305,
+     "method": "zne_richardson",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.3182095497088496
+     ]
+    },
+    "zne_poly1": {
+     "rmse": 0.3182095497088497,
+     "rmse_std": 0.0,
+     "mae": 0.2557398064246306,
+     "method": "zne_poly",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.3182095497088497
+     ]
+    },
+    "dvaqem_linear_ce": {
+     "rmse": 0.2158583828309539,
+     "mae": 0.14296677471044572,
+     "max_ae": 0.5591706533417824,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.2158583828309539
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_linear_l2": {
+     "rmse": 0.21572864416091406,
+     "mae": 0.1433727071241536,
+     "max_ae": 0.5465102479325876,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.21572864416091406
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_mlp_ce": {
+     "rmse": 0.18863694331577907,
+     "mae": 0.08646224969236564,
+     "max_ae": 0.5293216761938724,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.18863694331577907
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_mlp_l2": {
+     "rmse": 0.1882476659037898,
+     "mae": 0.0835347991962345,
+     "max_ae": 0.5288109282111955,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.1882476659037898
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_linear_mse": {
+     "rmse": 0.21635776099194864,
+     "mae": 0.13364093929007714,
+     "max_ae": 0.5718292017575441,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.21635776099194864
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "retrain_decoder": {
+     "rmse": 0.21040346014068131,
+     "mae": 0.13731109480912546,
+     "max_ae": 0.5435475575446416,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.21040346014068131
+     ],
+     "method": "retrain_decoder",
+     "shots": null,
+     "n_trials": 1,
+     "retrain_train_rmse": 0.029484156426353436
+    }
+   },
+   "config": {
+    "n_qubits": 5,
+    "folds": [
+     1,
+     3
+    ],
+    "shots": 1024,
+    "p_gate": 0.002,
+    "q_read": 0.02,
+    "n_calib": 8,
+    "n_science": 8,
+    "task": "QRANN alloy property",
+    "observable": "2*Z_2 Z_3 (4-bin parity functional)"
+   }
+  },
+  "QRANN-full": {
+   "arch": "QRANN-full",
+   "depth": 22,
+   "size": 26,
+   "n_params": 20,
+   "train_rmse": 0.09426121156913257,
+   "noiseless_floor": {
+    "rmse": 0.061727947615532706,
+    "mae": 0.03966356870038441,
+    "max_ae": 0.12720726768621482
+   },
+   "tv_noisy_vs_exact_fold1": 0.06666110726766195,
+   "tv_noisy_vs_exact_fold3": 0.08522146415069543,
+   "rmse_none": 0.22340116622773343,
+   "rmse_best_mitigated": 0.09116891734391944,
+   "best_mit_method": "dvaqem_linear_ce",
+   "gain": 2.4504,
+   "recovery_ratio": 1.4769,
+   "mitigation": {
+    "none": {
+     "rmse": 0.22340116622773343,
+     "mae": 0.2000757439246305,
+     "max_ae": 0.4241289686539238,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.22340116622773343
+     ],
+     "method": "none",
+     "shots": null,
+     "n_trials": 1
+    },
+    "linv_calib": {
+     "rmse": 0.11851938762688938,
+     "mae": 0.095795814867139,
+     "max_ae": 0.25542183094405857,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.11851938762688938
+     ],
+     "method": "linv_calib",
+     "shots": null,
+     "n_trials": 1
+    },
+    "zne_richardson": {
+     "rmse": 0.19698946228528497,
+     "rmse_std": 0.0,
+     "mae": 0.1622339470496305,
+     "method": "zne_richardson",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.19698946228528497
+     ]
+    },
+    "zne_poly1": {
+     "rmse": 0.19698946228528483,
+     "rmse_std": 0.0,
+     "mae": 0.1622339470496304,
+     "method": "zne_poly",
+     "shots": null,
+     "n_trials": 1,
+     "rmse_trials": [
+      0.19698946228528483
+     ]
+    },
+    "dvaqem_linear_ce": {
+     "rmse": 0.09116891734391944,
+     "mae": 0.074564635607577,
+     "max_ae": 0.18370962887508768,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.09116891734391944
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_linear_l2": {
+     "rmse": 0.09326965384536662,
+     "mae": 0.07886633438354096,
+     "max_ae": 0.17987085261748037,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.09326965384536662
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "dvaqem_mlp_ce": {
+     "rmse": 0.1337647205922139,
+     "mae": 0.08019021522017392,
+     "max_ae": 0.3597377804048132,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.1337647205922139
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_mlp_l2": {
+     "rmse": 0.129059631962515,
+     "mae": 0.08307780562472313,
+     "max_ae": 0.33849740896681024,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.129059631962515
+     ],
+     "method": "dvaqem_mlp",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 148
+    },
+    "dvaqem_linear_mse": {
+     "rmse": 0.11754236291182792,
+     "mae": 0.08898862034216322,
+     "max_ae": 0.24375754281960216,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.11754236291182792
+     ],
+     "method": "dvaqem_linear",
+     "shots": null,
+     "n_trials": 1,
+     "n_map_params": 16
+    },
+    "retrain_decoder": {
+     "rmse": 0.11714287770186031,
+     "mae": 0.09093853728816606,
+     "max_ae": 0.266404987744677,
+     "rmse_std": 0.0,
+     "rmse_trials": [
+      0.11714287770186031
+     ],
+     "method": "retrain_decoder",
+     "shots": null,
+     "n_trials": 1,
+     "retrain_train_rmse": 0.03350450477956062
+    }
+   },
+   "config": {
+    "n_qubits": 5,
+    "folds": [
+     1,
+     3
+    ],
+    "shots": 1024,
+    "p_gate": 0.002,
+    "q_read": 0.02,
+    "n_calib": 8,
+    "n_science": 8,
+    "task": "QRANN alloy property",
+    "observable": "2*Z_2 Z_3 (4-bin parity functional)"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "mode": "keymap",
+  "backend": "WK_C180_2",
+  "shots": 1024,
+  "keymap_shots": 200,
+  "mapping": true,
+  "submitted_utc": "2026-12-09T00:59:02Z",
+  "n_results": 4,
+  "model_subset": 1
+ },
+ "results": [
+  {
+   "i": 0,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "00",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "00": 200,
+    "01": 0,
+    "10": 0
+   }
+  },
+  {
+   "i": 1,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "01",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "00": 0,
+    "01": 200,
+    "11": 0
+   }
+  },
+  {
+   "i": 2,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "10",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "00": 0,
+    "10": 200,
+    "11": 0
+   }
+  },
+  {
+   "i": 3,
+   "purpose": "keymap",
+   "fold": 1,
+   "row": null,
+   "label": "11",
+   "index": null,
+   "shots": 200,
+   "counts": {
+    "00": 0,
+    "01": 8,
+    "10": 0,
+    "11": 192
+   }
+  }
+ ]
+}

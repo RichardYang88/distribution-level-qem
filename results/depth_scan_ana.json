@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "mode": "multi-run merge",
+    "backend": "WK_C180_3",
+    "block": [
+      96,
+      106
+    ],
+    "depths": [
+      7,
+      13,
+      19,
+      25,
+      31,
+      37
+    ],
+    "shots": 200,
+    "note": "Combined from 4 independent runs; inline analysis results used for depths 19,31,37. See /tmp/ds_31_37_v3.log, /tmp/ds_remaining.log"
+  },
+  "depths": [
+    7,
+    13,
+    19,
+    25,
+    31,
+    37
+  ],
+  "summary": [
+    {
+      "depth": 7,
+      "L": 1,
+      "tv_raw": 0.374,
+      "tv_raw_std": 0.0,
+      "tv_mit": 0.1626,
+      "tv_mit_std": 0.0,
+      "tv_gain": 2.3001,
+      "result": "PASS",
+      "source": "analyze_merged (backup chain)"
+    },
+    {
+      "depth": 13,
+      "L": 2,
+      "tv_raw": 0.127,
+      "tv_raw_std": 0.0,
+      "tv_mit": 0.0839,
+      "tv_mit_std": 0.0,
+      "tv_gain": 1.5148,
+      "result": "PASS",
+      "source": "analyze_merged (backup chain)"
+    },
+    {
+      "depth": 19,
+      "L": 3,
+      "tv_raw": 0.4602,
+      "tv_raw_std": 0.1124,
+      "tv_mit": 0.1728,
+      "tv_mit_std": 0.0844,
+      "tv_gain": 2.6635,
+      "result": "PASS",
+      "source": "inline (solo run)"
+    },
+    {
+      "depth": 25,
+      "L": 4,
+      "tv_raw": 0.3393,
+      "tv_raw_std": 0.0,
+      "tv_mit": 0.149,
+      "tv_mit_std": 0.0,
+      "tv_gain": 2.2763,
+      "result": "PASS",
+      "source": "analyze_merged (batch25 chain)"
+    },
+    {
+      "depth": 31,
+      "L": 5,
+      "tv_raw": 0.3354,
+      "tv_raw_std": 0.0,
+      "tv_mit": 0.0955,
+      "tv_mit_std": 0.0,
+      "tv_gain": 3.5108,
+      "result": "PASS",
+      "source": "inline (qenv run)"
+    },
+    {
+      "depth": 37,
+      "L": 6,
+      "tv_raw": 0.342,
+      "tv_raw_std": 0.0,
+      "tv_mit": 0.0924,
+      "tv_mit_std": 0.0,
+      "tv_gain": 3.7007,
+      "result": "PASS",
+      "source": "inline (qenv run)"
+    }
+  ]
+}
